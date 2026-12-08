@@ -37,6 +37,7 @@ p[epub|type~="z3998:salutation"]{
 /* Centered dedications */
 section[epub|type~="dedication"]{
 	text-align: center;
+	font-style: italic;
 }
 
 section[epub|type~="dedication"] > *{
