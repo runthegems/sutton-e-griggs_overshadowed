@@ -36,8 +36,8 @@ p[epub|type~="z3998:salutation"]{
 
 /* Centered dedications */
 section[epub|type~="dedication"]{
-	text-align: center;
 	font-style: italic;
+	text-align: center;
 }
 
 section[epub|type~="dedication"] > *{
@@ -47,8 +47,8 @@ section[epub|type~="dedication"] > *{
 	max-width: 80%;
 }
 
-section[epub|type~="dedication"] b:last-of-type {
-	margin-left:8em
+section[epub|type~="dedication"] b:last-of-type{
+	margin-left: 8em;
 }
 
 @supports(display: flex){
