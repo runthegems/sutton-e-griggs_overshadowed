@@ -59,7 +59,7 @@
 		<meta property="role" refines="#author" scheme="marc:relators">wpr</meta>
 		<dc:contributor id="artist">Eastman Johnson</dc:contributor>
 		<meta property="file-as" refines="#artist">Johnson, Eastman</meta>
-		<meta property="schema:alternateName" refines="#author">Jonathan Eastman Johnson</meta>
+		<meta property="schema:alternateName" refines="#artist">Jonathan Eastman Johnson</meta>
 		<link href="https://en.wikipedia.org/wiki/Eastman_Johnson" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n83177936.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
